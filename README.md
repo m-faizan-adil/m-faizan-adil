@@ -16,7 +16,6 @@
 ## About Me
 
 - Computer Science student at **IQRA University**
-- Frontend Developer Intern at **Disrupt Labs** (since August 2026), working on a large-scale industrial safety monitoring platform
 - Daily stack: **React, Next.js (App Router) and TypeScript**
 - I turn Figma designs into pixel-accurate, responsive, reusable component systems
 - I run a YouTube channel, **TechUniversityTutorials**, covering OS and university-level CS topics
