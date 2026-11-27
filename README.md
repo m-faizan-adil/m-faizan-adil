@@ -1,8 +1,8 @@
-<h1 align="center">Hey, I'm Faizan 👋</h1>
+<h1 align="center">Hi, I'm Faizan</h1>
 
 <p align="center">
-  CS student & frontend / full-stack developer from Karachi, Pakistan 🇵🇰<br/>
-  I build fast, clean, production-ready interfaces with React, Next.js & TypeScript.
+  CS student and frontend / full-stack developer from Karachi, Pakistan.<br/>
+  I build fast, clean, production-ready interfaces with React, Next.js and TypeScript.
 </p>
 
 <p align="center">
@@ -13,18 +13,18 @@
 
 ---
 
-## 🧑‍💻 About Me
+## About Me
 
-- 🎓 Computer Science student at **IQRA University**
-- 💼 Frontend Developer Intern at **Disrupt Labs** (since August 2026), working on a large-scale industrial safety monitoring platform
-- ⚛️ Daily driver: **React, Next.js (App Router) & TypeScript**
-- 🎨 I turn Figma designs into pixel-accurate, responsive, reusable component systems
-- 🎥 I run a YouTube channel, **TechUniversityTutorials**, covering OS and university-level CS topics
-- 📈 Interested in the stock market and in using LLMs to make sense of financial data
+- Computer Science student at **IQRA University**
+- Frontend Developer Intern at **Disrupt Labs** (since August 2026), working on a large-scale industrial safety monitoring platform
+- Daily stack: **React, Next.js (App Router) and TypeScript**
+- I turn Figma designs into pixel-accurate, responsive, reusable component systems
+- I run a YouTube channel, **TechUniversityTutorials**, covering OS and university-level CS topics
+- Interested in the stock market and in using LLMs to make sense of financial data
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Frontend**
 
@@ -32,7 +32,7 @@
   <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css,redux" alt="Frontend stack" />
 </p>
 
-**Backend & Database**
+**Backend and Database**
 
 <p>
   <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" alt="Backend stack" />
@@ -46,18 +46,21 @@
 
 ---
 
-## 🚀 What I've Been Building
+## Professional Work
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| **Industrial Safety Monitoring Platform** *(internship work)* | A 600+ file production platform for camera management, ROI configuration and real-time safety alerts. I work on canvas-based ROI tooling, alert flows and a Next.js App Router migration. | React, TypeScript, Next.js, RTK Query, react-konva |
-| **PSX Analyzer** | Analyzes Pakistan Stock Exchange company reports: extracts financials, calculates ratios and generates a structured seven-section LLM analysis. | Next.js, Groq (Llama), pdf-parse |
-| **Zahrish Fragrance** | Full-stack perfume e-commerce store with an admin and review module, a server-side API proxy and MongoDB Atlas. | Next.js, Express, MongoDB, TypeScript |
-| **E-commerce Frontend** | Component-driven storefront built from Figma specs with Server Components, Suspense streaming and a shadcn/ui design system. | Next.js, Tailwind, shadcn/ui |
+**Industrial Safety Monitoring Platform** (internship, private codebase): a 600+ file production platform for camera management, ROI configuration and real-time safety alerts. I work on canvas-based ROI tooling, alert flows and a Next.js App Router migration.
+`React` `TypeScript` `Next.js` `RTK Query` `react-konva`
 
 ---
 
-## 📊 GitHub Stats
+## Projects
+
+<!-- PROJECTS:START -->
+<!-- PROJECTS:END -->
+
+---
+
+## GitHub Stats
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=m-faizan-adil&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
@@ -66,15 +69,7 @@
 
 ---
 
-## 🌱 Currently
-
-- 🔭 Shipping features and fixing bugs on a production React/Next.js codebase
-- 📚 Going deeper into Next.js App Router patterns, Server Components and performance
-- 🤝 Open to collaborating on interesting frontend and full-stack projects
-
----
-
-## 📫 Let's Connect
+## Connect
 
 <p>
   <a href="https://github.com/m-faizan-adil"><img src="https://img.shields.io/badge/GitHub-m--faizan--adil-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
@@ -84,5 +79,3 @@
   <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   -->
 </p>
-
-<p align="center"><i>"Make it work, make it right, make it fast."</i></p>
