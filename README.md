@@ -22,7 +22,7 @@ Coming soon! I'm working on projects that demonstrate my development skills and 
 ### 🤝 Connect With Me
 
 - GitHub: https://github.com/m-faizan-adil
-- LinkedIn: [Add your LinkedIn URL]
+- LinkedIn: [[Add your LinkedIn URL]](https://www.linkedin.com/in/muhammad-faizan-adil/)
 - Portfolio: [Add your portfolio URL]
 
 ---
