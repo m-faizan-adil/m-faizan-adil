@@ -56,6 +56,7 @@
 ## Projects
 
 <!-- PROJECTS:START -->
+_Projects will appear here automatically._
 <!-- PROJECTS:END -->
 
 ---
